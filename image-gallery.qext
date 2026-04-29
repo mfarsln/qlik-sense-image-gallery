@@ -1,0 +1,15 @@
+{
+    "name": "Image Gallery",
+    "description": "Displays images from a URL field in a flexible card gallery with optional stats and image fit controls.",
+    "type": "visualization",
+    "version": "1.0.0",
+    "icon": "image",
+    "author": "f.arslan",
+    "homepage": "",
+    "keywords": "qlik-sense, visualization, image, gallery",
+    "license": "",
+    "repository": "",
+    "dependencies": {
+        "qlik-sense": ">=3.0.x"
+    }
+}
